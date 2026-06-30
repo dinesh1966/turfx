@@ -1767,7 +1767,7 @@ ul {
         cursor: pointer;
     }
 
-    .header-action {
+    .header-action a {
         display: none;
     }
 
@@ -1978,4 +1978,10 @@ body.light-theme .newsletter-form input {
 
 body.light-theme .footer-bottom {
     border-top: 1px solid var(--border);
+}
+
+@media (max-width: 600px) {
+    body.light-theme .nav {
+        background: rgba(244, 246, 248, 0.95);
+    }
 }
