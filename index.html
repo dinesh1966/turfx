@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TurfX | Premium Football Turf</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Pannellum CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Background Effects -->
+    <div class="noise-overlay"></div>
+    <div class="orange-glow-bg"></div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#">TURF<span>X</span></a>
+            </div>
+            <nav class="nav">
+                <ul class="nav-links">
+                    <li><a href="#hero" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="#facilities" class="nav-link">Facilities</a></li>
+                    <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-action" style="display: flex; gap: 1rem; align-items: center;">
+                <button id="theme-toggle" class="btn btn-secondary magnetic-btn" style="padding: 0; width: 45px; height: 45px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer;">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <a href="#booking" class="btn btn-primary magnetic-btn">Book Now</a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section 1: Hero -->
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <img src="image.png" alt="Football Turf at Night">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="text-reveal">PLAY HARD.</span>
+                        <span class="text-reveal highlight">WIN EASY.</span>
+                    </h1>
+                    <p class="hero-subtitle">Experience the ultimate premium multi-sport turf. Football, Cricket & Volleyball. Designed for champions, built for luxury.</p>
+                    <div class="hero-buttons">
+                        <a href="#booking" class="btn btn-primary magnetic-btn">Book Now</a>
+                        <a href="#about" class="btn btn-secondary magnetic-btn">Check Availability</a>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Live Slot Booking -->
+        <section class="booking-section section-padding" id="booking">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Live Slot Booking</h2>
+                    <p class="section-subtitle">Reserve your game time instantly. Premium slots sell out fast.</p>
+                </div>
+                <div class="booking-widget glass-card">
+                    <div class="booking-controls" style="flex-wrap: wrap; gap: 20px;">
+                        <div class="sport-filters" style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <button class="filter-btn active sport-btn" data-sport="football"><i class="fas fa-futbol"></i> Football</button>
+                            <button class="filter-btn sport-btn" data-sport="cricket"><i class="fas fa-baseball-ball"></i> Cricket</button>
+                            <button class="filter-btn sport-btn" data-sport="volleyball"><i class="fas fa-volleyball-ball"></i> Volleyball</button>
+                        </div>
+                        <div class="date-picker">
+                            <i class="far fa-calendar-alt"></i>
+                            <input type="date" id="booking-date" value="2024-05-20">
+                        </div>
+                        <div class="legend">
+                            <span class="legend-item"><span class="dot dot-green"></span> Available</span>
+                            <span class="legend-item"><span class="dot dot-orange"></span> Limited</span>
+                            <span class="legend-item"><span class="dot dot-red"></span> Booked</span>
+                        </div>
+                    </div>
+                    <div class="slots-grid">
+                        <div class="slot available">
+                            <span class="time">06:00 AM - 07:00 AM</span>
+                            <span class="price">$50</span>
+                        </div>
+                        <div class="slot limited">
+                            <span class="time">07:00 AM - 08:00 AM</span>
+                            <span class="price">$50</span>
+                        </div>
+                        <div class="slot booked">
+                            <span class="time">08:00 AM - 09:00 AM</span>
+                            <span class="status-text">Booked</span>
+                        </div>
+                        <div class="slot available">
+                            <span class="time">06:00 PM - 07:00 PM</span>
+                            <span class="price">$80</span>
+                        </div>
+                        <div class="slot available">
+                            <span class="time">07:00 PM - 08:00 PM</span>
+                            <span class="price">$80</span>
+                        </div>
+                        <div class="slot booked">
+                            <span class="time">08:00 PM - 09:00 PM</span>
+                            <span class="status-text">Booked</span>
+                        </div>
+                    </div>
+                    <form class="luxury-form mt-4" style="text-align: left; padding-top: 1.5rem; border-top: 1px solid var(--border);">
+                        <h3 style="margin-bottom: 1.5rem; font-size: 1.5rem;">Enter Your Details</h3>
+                        <div style="display: flex; gap: 1rem; margin-bottom: 1rem;">
+                            <div class="input-group" style="flex: 1;">
+                                <input type="text" id="b-name" required>
+                                <label for="b-name">Full Name</label>
+                            </div>
+                            <div class="input-group" style="flex: 1;">
+                                <input type="tel" id="b-phone" required>
+                                <label for="b-phone">Phone Number</label>
+                            </div>
+                        </div>
+                        <div class="booking-action text-center mt-2">
+                            <button type="submit" class="btn btn-primary magnetic-btn w-100">Confirm Booking</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: About the Turf -->
+        <section class="about-section section-padding" id="about">
+            <div class="container about-container">
+                <div class="about-image-wrapper">
+                    <div class="about-image glass-card">
+                        <img src="images/gallery-1.jpg" alt="Turf Ground">
+                    </div>
+                    <div class="stats-card glass-card">
+                        <div class="stat-item">
+                            <h3 class="stat-number">10+</h3>
+                            <p class="stat-label">Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">Built for Champions</h2>
+                    <p class="section-desc">Our premium artificial turf is designed to replicate the exact feel of professional grass pitches. We offer state-of-the-art facilities for an unmatched playing experience.</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check-circle"></i> FIFA Approved 5G Turf</li>
+                        <li><i class="fas fa-check-circle"></i> Professional LED Floodlights</li>
+                        <li><i class="fas fa-check-circle"></i> Shock Pad Underlay</li>
+                    </ul>
+                    <a href="about.html" class="btn btn-secondary magnetic-btn mt-4">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Facilities -->
+        <section class="facilities-section section-padding" id="facilities">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Premium Facilities</h2>
+                    <p class="section-subtitle">Everything you need for the perfect game.</p>
+                </div>
+                <div class="facilities-grid">
+                    <div class="facility-card glass-card">
+                        <div class="icon-wrapper"><i class="fas fa-lightbulb"></i></div>
+                        <h3>Flood Lights</h3>
+                        <p>Pro-grade LED lighting</p>
+                    </div>
+                    <div class="facility-card glass-card">
+                        <div class="icon-wrapper"><i class="fas fa-tshirt"></i></div>
+                        <h3>Changing Room</h3>
+                        <p>Luxury lockers & showers</p>
+                    </div>
+                    <div class="facility-card glass-card">
+                        <div class="icon-wrapper"><i class="fas fa-car"></i></div>
+                        <h3>Parking</h3>
+                        <p>Secure valet parking</p>
+                    </div>
+                    <div class="facility-card glass-card">
+                        <div class="icon-wrapper"><i class="fas fa-wifi"></i></div>
+                        <h3>Free WiFi</h3>
+                        <p>High-speed connectivity</p>
+                    </div>
+                    <div class="facility-card glass-card">
+                        <div class="icon-wrapper"><i class="fas fa-music"></i></div>
+                        <h3>Music System</h3>
+                        <p>Bluetooth surround sound</p>
+                    </div>
+                    <div class="facility-card glass-card">
+                        <div class="icon-wrapper"><i class="fas fa-coffee"></i></div>
+                        <h3>Refreshments</h3>
+                        <p>Energy drinks & snacks</p>
+                    </div>
+                    <div class="facility-card glass-card">
+                        <div class="icon-wrapper"><i class="fas fa-medkit"></i></div>
+                        <h3>First Aid</h3>
+                        <p>On-site medical kit</p>
+                    </div>
+                    <div class="facility-card glass-card">
+                        <div class="icon-wrapper"><i class="fas fa-restroom"></i></div>
+                        <h3>Washroom</h3>
+                        <p>Clean & hygienic</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Why Choose Us -->
+        <section class="why-us-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Why Choose Us</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class="fas fa-star"></i></div>
+                        <div class="timeline-content glass-card">
+                            <h3>100% Premium Turf</h3>
+                            <p>Imported FIFA standard artificial grass for safety and performance.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class="fas fa-tools"></i></div>
+                        <div class="timeline-content glass-card">
+                            <h3>Professional Maintenance</h3>
+                            <p>Daily grooming and sanitization of the playing surface.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class="fas fa-headset"></i></div>
+                        <div class="timeline-content glass-card">
+                            <h3>24x7 Support</h3>
+                            <p>Dedicated staff available round the clock for your needs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Pricing -->
+        <section class="pricing-section section-padding" id="pricing">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Pricing Plans</h2>
+                    <p class="section-subtitle">Transparent pricing. No hidden fees.</p>
+                </div>
+                <div class="pricing-grid">
+                    <div class="pricing-card glass-card">
+                        <div class="pricing-header">
+                            <h3>Morning</h3>
+                            <p>06:00 AM - 12:00 PM</p>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="currency">$</span><span class="amount">50</span><span class="period">/hr</span>
+                        </div>
+                        <button class="btn btn-secondary magnetic-btn w-100">Book Now</button>
+                    </div>
+                    <div class="pricing-card glass-card popular">
+                        <div class="popular-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h3>Evening</h3>
+                            <p>04:00 PM - 11:00 PM</p>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="currency">$</span><span class="amount">80</span><span class="period">/hr</span>
+                        </div>
+                        <button class="btn btn-primary magnetic-btn w-100">Book Now</button>
+                    </div>
+                    <div class="pricing-card glass-card">
+                        <div class="pricing-header">
+                            <h3>Weekend</h3>
+                            <p>Sat & Sun (All Day)</p>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="currency">$</span><span class="amount">100</span><span class="period">/hr</span>
+                        </div>
+                        <button class="btn btn-secondary magnetic-btn w-100">Book Now</button>
+                    </div>
+                    <div class="pricing-card glass-card">
+                        <div class="pricing-header">
+                            <h3>Membership</h3>
+                            <p>Monthly Access</p>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="currency">$</span><span class="amount">299</span><span class="period">/mo</span>
+                        </div>
+                        <button class="btn btn-secondary magnetic-btn w-100">Join Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: 360 Degree Experience -->
+        <section class="vr-section section-padding">
+            <div class="container">
+                <div class="vr-banner glass-card">
+                    <img src="images/gallery-2.jpg" alt="360 View Placeholder">
+                    <div class="vr-overlay">
+                        <h2>Immersive 360Â° View</h2>
+                        <p>Explore our world-class turf virtually before you step on the pitch.</p>
+                        <button class="btn btn-primary magnetic-btn vr-btn">
+                            <i class="fas fa-vr-cardboard"></i> Enter 360Â° Tour
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Gallery -->
+        <section class="gallery-section section-padding" id="gallery">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Gallery</h2>
+                    <div class="gallery-filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="football">Football</button>
+                        <button class="filter-btn" data-filter="cricket">Cricket</button>
+                        <button class="filter-btn" data-filter="volleyball">Volleyball</button>
+                    </div>
+                </div>
+                <div class="masonry-grid">
+                    <div class="gallery-item glass-card football">
+                        <img src="images/gallery-3.jpg" alt="Gallery Image 1">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item glass-card cricket">
+                        <img src="images/gallery-6.jpg" alt="Gallery Image 2">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item glass-card volleyball">
+                        <img src="images/football-3d.png" alt="Gallery Image 3">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item glass-card football">
+                        <img src="image.png" alt="Gallery Image 4">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item glass-card cricket">
+                        <img src="images/gallery-1.jpg" alt="Gallery Image 5">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item glass-card volleyball">
+                        <img src="images/gallery-2.jpg" alt="Gallery Image 6">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <!-- Duplicates for Marquee -->
+                    <div class="gallery-item glass-card football duplicate">
+                        <img src="images/gallery-3.jpg" alt="Gallery Image 1">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item glass-card cricket duplicate">
+                        <img src="images/gallery-6.jpg" alt="Gallery Image 2">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item glass-card volleyball duplicate">
+                        <img src="images/football-3d.png" alt="Gallery Image 3">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item glass-card football duplicate">
+                        <img src="image.png" alt="Gallery Image 4">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item glass-card cricket duplicate">
+                        <img src="images/gallery-1.jpg" alt="Gallery Image 5">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item glass-card volleyball duplicate">
+                        <img src="images/gallery-2.jpg" alt="Gallery Image 6">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 9: Upcoming Tournaments -->
+        <section class="tournaments-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Upcoming Tournaments</h2>
+                </div>
+                <div class="tournament-card glass-card">
+                    <div class="tourney-image">
+                        <img src="images/trophy.jpg" alt="Tournament Trophy">
+                    </div>
+                    <div class="tourney-content">
+                        <div class="tourney-badge">Featured</div>
+                        <h3>Summer Night Cup 2024</h3>
+                        <p>5v5 Football Tournament. Limited slots available. Register your team now.</p>
+                        <div class="tourney-details">
+                            <div class="detail"><i class="fas fa-calendar"></i> Aug 15 - Aug 20</div>
+                            <div class="detail"><i class="fas fa-trophy"></i> Prize Pool: $5000</div>
+                        </div>
+                        <div class="countdown" id="countdown">
+                            <div class="time-box"><span class="num">12</span><span class="label">Days</span></div>
+                            <div class="time-box"><span class="num">08</span><span class="label">Hrs</span></div>
+                            <div class="time-box"><span class="num">45</span><span class="label">Mins</span></div>
+                        </div>
+                        <button class="btn btn-primary magnetic-btn mt-4">Register Team</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 10: Membership -->
+        <section class="membership-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Exclusive Membership</h2>
+                </div>
+                <div class="membership-grid">
+                    <div class="member-card glass-card">
+                        <h3>Silver</h3>
+                        <p class="desc">For casual players.</p>
+                        <ul class="benefits">
+                            <li><i class="fas fa-check"></i> 5% Off Bookings</li>
+                            <li><i class="fas fa-check"></i> Priority Support</li>
+                            <li class="disabled"><i class="fas fa-times"></i> Free Locker</li>
+                        </ul>
+                        <button class="btn btn-secondary magnetic-btn w-100 mt-4">Choose Silver</button>
+                    </div>
+                    <div class="member-card glass-card gold">
+                        <div class="popular-badge">Recommended</div>
+                        <h3>Gold</h3>
+                        <p class="desc">For regular players.</p>
+                        <ul class="benefits">
+                            <li><i class="fas fa-check"></i> 15% Off Bookings</li>
+                            <li><i class="fas fa-check"></i> Priority Support</li>
+                            <li><i class="fas fa-check"></i> Free Locker</li>
+                        </ul>
+                        <button class="btn btn-primary magnetic-btn w-100 mt-4">Choose Gold</button>
+                    </div>
+                    <div class="member-card glass-card">
+                        <h3>Platinum</h3>
+                        <p class="desc">For professional teams.</p>
+                        <ul class="benefits">
+                            <li><i class="fas fa-check"></i> 25% Off Bookings</li>
+                            <li><i class="fas fa-check"></i> 24/7 Priority Support</li>
+                            <li><i class="fas fa-check"></i> Free Locker & Parking</li>
+                        </ul>
+                        <button class="btn btn-secondary magnetic-btn w-100 mt-4">Choose Platinum</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 11: Player Reviews -->
+        <section class="reviews-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Player Reviews</h2>
+                </div>
+                <div class="reviews-slider">
+                    <div class="review-track">
+                        <!-- Review 1 -->
+                        <div class="review-card glass-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"The best turf in the city! The lighting is amazing, and the grass quality is top-notch. Feels exactly like playing on a professional pitch."</p>
+                            <div class="reviewer">
+                                <img src="images/football-3d.png" alt="User">
+                                <div>
+                                    <h4>Alex Johnson</h4>
+                                    <span>Amateur League</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Review 2 -->
+                        <div class="review-card glass-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"Premium facilities and great customer service. Booking slots is incredibly easy. Highly recommended for weekend games."</p>
+                            <div class="reviewer">
+                                <img src="images/football-3d.png" alt="User">
+                                <div>
+                                    <h4>Sarah Williams</h4>
+                                    <span>Team Captain</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Review 3 -->
+                        <div class="review-card glass-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"Love the night vibe here. The floodlights are bright and don't glare. Plus, the changing rooms are very clean."</p>
+                            <div class="reviewer">
+                                <img src="images/football-3d.png" alt="User">
+                                <div>
+                                    <h4>Michael Chen</h4>
+                                    <span>Regular Player</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Duplicated Reviews for Seamless Marquee -->
+                        <!-- Review 1 -->
+                        <div class="review-card glass-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"The best turf in the city! The lighting is amazing, and the grass quality is top-notch. Feels exactly like playing on a professional pitch."</p>
+                            <div class="reviewer">
+                                <img src="images/football-3d.png" alt="User">
+                                <div>
+                                    <h4>Alex Johnson</h4>
+                                    <span>Amateur League</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Review 2 -->
+                        <div class="review-card glass-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"Premium facilities and great customer service. Booking slots is incredibly easy. Highly recommended for weekend games."</p>
+                            <div class="reviewer">
+                                <img src="images/football-3d.png" alt="User">
+                                <div>
+                                    <h4>Sarah Williams</h4>
+                                    <span>Team Captain</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Review 3 -->
+                        <div class="review-card glass-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"Love the night vibe here. The floodlights are bright and don't glare. Plus, the changing rooms are very clean."</p>
+                            <div class="reviewer">
+                                <img src="images/football-3d.png" alt="User">
+                                <div>
+                                    <h4>Michael Chen</h4>
+                                    <span>Regular Player</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 12: FAQ -->
+        <section class="faq-section section-padding">
+            <div class="container faq-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">FAQ</h2>
+                </div>
+                <div class="accordion">
+                    <div class="accordion-item glass-card">
+                        <div class="accordion-header">
+                            <h3>What are the turf timings?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-body">
+                            <p>We are open 24/7. You can book a slot at any time of the day or night through our online booking system.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item glass-card">
+                        <div class="accordion-header">
+                            <h3>Do you provide footballs and bibs?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-body">
+                            <p>Yes, premium quality footballs and freshly washed bibs are provided free of cost with every booking.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item glass-card">
+                        <div class="accordion-header">
+                            <h3>What is the cancellation policy?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-body">
+                            <p>Cancellations made 24 hours prior to the booking time are eligible for a full refund. Cancellations within 24 hours are non-refundable.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 13: Contact -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container contact-container">
+                <div class="contact-form-wrapper glass-card">
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Get in Touch</h2>
+                    <form class="luxury-form">
+                        <div class="input-group">
+                            <input type="text" id="name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" rows="4" required></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary magnetic-btn mt-2 w-100">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info glass-card">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>A1, Geethanjali street, phase 2, Vellakinar piravu, Coimbatore 641029</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>goodwillsportsturfx@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 99941 57721</p>
+                        </div>
+                    </div>
+                    <div class="social-links mt-4">
+                        <a href="#" class="magnetic-btn"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="magnetic-btn"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="magnetic-btn"><i class="fab fa-twitter"></i></a>
+                        <a href="https://wa.me/919994157721" target="_blank" class="magnetic-btn whatsapp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Section 14: Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <div class="logo">
+                    <a href="#">TURF<span>X</span></a>
+                </div>
+                <p class="mt-2 text-gray">The ultimate premium football turf experience. Play hard, win easy in luxury.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cancellation Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Email Address">
+                    <button class="btn btn-primary"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2024 TurfX. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919994157721" target="_blank" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+
+    <!-- Image Modal -->
+    <div class="image-modal" id="imageModal">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <img src="" alt="Popup Image" id="modalImage">
+    </div>
+
+    <!-- Booking Modal -->
+    <div class="booking-modal" id="bookingModal">
+        <div class="booking-modal-content glass-card">
+            <span class="modal-close" id="bookingModalClose" style="top: 15px; right: 20px; font-size: 2rem;">&times;</span>
+            <h2 class="section-title" style="font-size: 2.5rem; margin-bottom: 1.5rem; text-align: center;">Book Your Slot</h2>
+            <form class="luxury-form">
+                <div class="input-group" style="margin-bottom: 1.5rem;">
+                    <input type="text" id="modal-name" required>
+                    <label for="modal-name">Full Name</label>
+                </div>
+                <div class="input-group" style="margin-bottom: 1.5rem;">
+                    <input type="tel" id="modal-phone" required>
+                    <label for="modal-phone">Phone Number</label>
+                </div>
+                <div class="input-group" style="margin-bottom: 1.5rem;">
+                    <input type="date" id="modal-date" required>
+                    <label for="modal-date" style="top: -10px; font-size: 0.8rem; color: var(--primary);">Select Date</label>
+                </div>
+                <button type="submit" class="btn btn-primary magnetic-btn w-100" style="padding: 1.2rem;">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- VR Modal -->
+    <div class="vr-modal" id="vrModal">
+        <span class="modal-close" id="vrModalClose">&times;</span>
+        <div class="vr-modal-content" id="panorama-container"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
